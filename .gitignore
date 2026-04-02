@@ -1,0 +1,4 @@
+go-jsonfmt
+*.exe
+*.log
+.DS_Store
